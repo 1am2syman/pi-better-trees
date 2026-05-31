@@ -1,0 +1,15 @@
+{
+  "name": "pi-better-trees",
+  "version": "1.0.0",
+  "description": "Incremental workflow with /marker, /sprout, and /end for long Pi sessions",
+  "keywords": ["pi-package"],
+  "main": "extensions/auto-trees.ts",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1am2syman/pi-better-trees.git"
+  },
+  "license": "MIT"
+}
